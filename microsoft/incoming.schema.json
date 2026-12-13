@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "product": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "body": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "product",
+    "title",
+    "body"
+  ]
+}

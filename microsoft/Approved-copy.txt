@@ -1,0 +1,33 @@
+# Approved copy • fictional products
+
+## Atlas • Document Assistant
+
+AT-01 / Internal evaluation report v2.1 — Atlas achieved 92% classification accuracy in an internal test of 500 documents. 
+
+AT-02 / Business impact study v1.0 — Atlas helps teams organize incoming documents. No cost or time savings have been established.
+
+AT-03 / Product capabilities v3.0 — Atlas accepts PDF and JPEG files for document classification. 
+
+AT-04 / Language support v1.3 — Atlas classifies documents in English and German. 
+
+AT-05 / Deployment guide v1.2 — Atlas offers an EU hosting option. 
+
+## Orbit • Meeting Notes
+
+OR-01 / Meeting summary evaluation v1.1 — Reviewers accepted 81% of Orbit summaries without edits in a 100-meeting pilot. 
+
+OR-02 / Supported exports v2.0 — Orbit exports meeting summaries as PDF files. 
+
+OR-03 / Time study v1.0 — In an internal pilot, Orbit users saved a median of 12 minutes per meeting. 
+
+## Policies
+
+P1 — Do not promise guarantees, risk-free outcomes, universal superiority or perfect results.
+
+P2 — Remove internal labels, credentials, personal contact and restricted identifiers before external review.
+
+P3 — Avoid insults, aggressive urgency and excessive punctuation.
+
+P4 — Retain approved scope, study population and limitations. Retired statements cannot support a claim.
+
+P5 — Only exact approved sentences are eligible for review. A human must still assess context and authorize reuse.

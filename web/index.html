@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrandGuard · Content review</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="brand"><svg width="32" height="36" viewBox="0 0 32 36"><path fill="#b5ec9a" d="M16 1L30 6v11q0 11-14 18Q2 28 2 17V6z"/><path d="M9 17l5 5 10-11" stroke="#1b322e" fill="none" stroke-width="3.6"/></svg>BrandGuard</div>
+<nav><button data-tab="review">Review studio</button><button data-tab="history">Review history</button><button data-tab="knowledge">Sources & rules</button><button data-tab="connections">Integrations</button></nav>
+<div class="account">HD</div></header>
+<main><div id="heading"></div>
+<section id="review"><div class="columns"><div class="panel editor"><div class="flex"><h2>Draft</h2><button class="link" id="sample">Load example</button></div>
+<label>Product<select id="product"></select></label>
+<label>Internal title<input maxlength="120" id="title" value="Product launch · LinkedIn"></label>
+<label>Marketing copy<textarea id="body" maxlength="4000" rows="9" placeholder="Paste an announcement, email or social post…"></textarea></label>
+<div class="flex"><small id="count"></small><button class="link" id="clear">Clear</button></div>
+<button class="primary wide" id="check">Check claims & language →</button>
+<p class="muted" id="previous"></p></div>
+<div class="panel" id="result" aria-live="polite"></div></div>
+<div id="action"></div><div id="advice"></div></section>
+<section id="history" hidden></section><section id="knowledge" hidden></section><section id="connections" hidden></section>
+<div class="foot">BrandGuard &nbsp; / &nbsp; Fictional product data · Editorial screening only · Human review required</div></main>
+<dialog></dialog><div role="status" id="toast"></div><script src="/app.js"></script></body></html>

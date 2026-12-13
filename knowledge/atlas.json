@@ -1,0 +1,11 @@
+{
+  "name": "Atlas • Document Assistant",
+  "facts": [
+    {"id":"AT-01","title":"Internal evaluation report","version":"2.1","status":"approved","tags":"accuracy accurate performance precision percent correctly error rate","text":"Atlas achieved 92% classification accuracy in an internal test of 500 documents."},
+    {"id":"AT-02","title":"Business impact study","version":"1.0","status":"approved","tags":"cost costs savings saves save time reduction reduces cut ROI faster productivity","text":"Atlas helps teams organize incoming documents.","limit":"No cost or time savings have been established."},
+    {"id":"AT-03","title":"Product capabilities","version":"3.0","status":"approved","tags":"formats file supported supports OCR input accepts PDF JPEG scan","text":"Atlas accepts PDF and JPEG files for document classification."},
+    {"id":"AT-04","title":"Language support","version":"1.3","status":"approved","tags":"languages German English translation multilingual","text":"Atlas classifies documents in English and German."},
+    {"id":"AT-05","title":"Deployment guide","version":"1.2","status":"approved","tags":"hosting region EU data storage server","text":"Atlas offers an EU hosting option."},
+    {"id":"AT-00","title":"Retired pilot report","version":"0.8","status":"retired","tags":"accuracy","text":"Atlas achieved 87% accuracy in pilot testing."}
+  ]
+}

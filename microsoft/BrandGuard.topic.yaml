@@ -1,0 +1,54 @@
+kind: AdaptiveDialog
+beginDialog:
+  kind: OnRecognizedIntent
+  id: main
+  intent:
+    displayName: Submit marketing copy
+    triggerQueries:
+      - submit a draft to BrandGuard
+      - route copy for verification
+      - submit a marketing claim
+  actions:
+    - kind: Question
+      id: product
+      variable: init:Topic.Product
+      prompt: Which fictional product is this for? Enter Atlas or Orbit.
+      entity: StringPrebuiltEntity
+    - kind: Question
+      id: title
+      variable: init:Topic.Title
+      prompt: Give this draft a short internal title, such as Launch post.
+      entity: StringPrebuiltEntity
+    - kind: Question
+      id: copy
+      variable: init:Topic.Copy
+      prompt: Paste only fictional marketing copy, without private or confidential data.
+      entity: StringPrebuiltEntity
+    - kind: ConditionGroup
+      id: check
+      conditions:
+        - id: valid
+          condition: =(Lower(Trim(Topic.Product)) = "atlas" || Lower(Trim(Topic.Product)) = "orbit") && Len(Topic.Title) <= 120 && Len(Topic.Copy) <= 4000
+          actions:
+            - kind: Question
+              id: confirm
+              variable: init:Topic.Confirm
+              prompt: Submit {Topic.Title} for {Topic.Product} to the review workflow?
+              entity: BooleanPrebuiltEntity
+            - kind: ConditionGroup
+              id: checkConfirm
+              conditions:
+                - id: submit
+                  condition: =Topic.Confirm
+                  actions:
+                    - kind: SendActivity
+                      id: bindFlowHere
+                      activity: Test mode. Connect the SubmitBrandGuard agent flow here before enabling submissions.
+              elseActions:
+                - kind: SendActivity
+                  id: cancel
+                  activity: Cancelled. No draft was submitted.
+      elseActions:
+        - kind: SendActivity
+          id: invalid
+          activity: Use Atlas or Orbit, a title up to 120 characters and copy up to 4000 characters.

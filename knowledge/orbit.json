@@ -1,0 +1,8 @@
+{
+  "name":"Orbit • Meeting Notes",
+  "facts":[
+    {"id":"OR-01","title":"Meeting summary evaluation","version":"1.1","status":"approved","tags":"accuracy accurate performance score precision","text":"Reviewers accepted 81% of Orbit summaries without edits in a 100-meeting pilot."},
+    {"id":"OR-02","title":"Supported exports","version":"2.0","status":"approved","tags":"export formats saves files Word PDF","text":"Orbit exports meeting summaries as PDF files."},
+    {"id":"OR-03","title":"Time study","version":"1.0","status":"approved","tags":"saves time saving minutes faster productivity","text":"In an internal pilot, Orbit users saved a median of 12 minutes per meeting."}
+  ]
+}

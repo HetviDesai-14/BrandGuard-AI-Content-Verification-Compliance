@@ -1,0 +1,7 @@
+[
+ {"id":"P1","title":"Avoid absolute claims","rule":"Do not promise guarantees, risk-free outcomes, universal superiority or perfect results."},
+ {"id":"P2","title":"Protect confidential information","rule":"Remove internal labels, credentials, personal contact and restricted identifiers before external review."},
+ {"id":"P3","title":"Keep a professional tone","rule":"Avoid insults, aggressive urgency and excessive punctuation."},
+ {"id":"P4","title":"Use current evidence","rule":"Retain approved scope, study population and limitations. Retired statements cannot support a claim."},
+ {"id":"P5","title":"Human decision required","rule":"Only exact approved sentences are eligible for review. A human must still assess context and authorize reuse."}
+]
